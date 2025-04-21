@@ -2,7 +2,7 @@
 <html lang="en">
     <head>
         <meta charset="UTF-8" />
-        <title>Gallery - Prayag Yadav</title>
+        <title>Template - Prayag Yadav</title>
         <meta name="viewport" content="width=device-width, initial-scale=1.0" />
         <style></style>
     </head>
@@ -11,9 +11,11 @@
         <nav>
             <a href="./index.html">Home</a> | <a href="./about.html">About</a> |
             <a href="./projects.html">Projects</a> |
-            <a href="./cv.html">CV</a> | <a href="./gallery.html">Gallery</a> |
+            <a href="./cv.html">CV</a> |
+            <a href="https://photos.prayagyadav.com">Photos</a> |
             <a href="https://www.prayagyadav.com">Normal Mode</a> |
-            <a href="https://blog.prayagyadav.com">Blog</a>
+            <a href="https://blog.prayagyadav.com">Blog</a> |
+            <!-- <a href="./template.html">Template</a> | -->
         </nav>
         <p></p>
 
