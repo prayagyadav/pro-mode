@@ -1,8 +1,33 @@
-<html>
+<!doctype html>
+<html lang="en">
     <head>
+        <meta charset="UTF-8" />
         <title>CV - Prayag Yadav</title>
         <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-        <style></style>
+
+        <!-- KaTeX CSS -->
+        <link
+            rel="stylesheet"
+            href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        />
+
+        <!-- KaTeX JS -->
+        <script
+            defer
+            src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+        ></script>
+
+        <!-- KaTeX Auto-render -->
+        <script
+            defer
+            src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+            onload="renderMathInElement(document.body, {
+                  delimiters: [
+                    {left: '$$', right: '$$', display: true},
+                    {left: '$', right: '$', display: false}
+                  ]
+                });"
+        ></script>
     </head>
     <body>
         <h1>CV</h1>
@@ -13,7 +38,375 @@
             <a href="https://www.prayagyadav.com">Normal Mode</a> |
             <a href="https://blog.prayagyadav.com">Blog</a>
         </nav>
-        <p></p>
+
+        <!--  -->
+
+        <h1>Curriculum Vitae</h1>
+
+        <div className="flex float-right">
+            <a href="https://www.prayagyadav.com/docs/CV.pdf">
+                <button className="hover:text-blue-400 underline">
+                    Download PDF ⬇️
+                </button>
+            </a>
+        </div>
+
+        <p><strong>Name:</strong> Prayag Yadav</p>
+        <p><strong>Date of Birth:</strong> 25 April 2001</p>
+        <p><strong>Age:</strong> 23 years</p>
+        <p><strong>Nationality:</strong> Indian</p>
+        <p><strong>Sex:</strong> Male</p>
+        <p><strong>Contact:</strong> prayagyadav206@gmail.com</p>
+        <p><strong>Website:</strong> https://www.prayagyadav.com</p>
+        <p><strong>Address:</strong> Hyderabad, India</p>
+        <p><strong>Phone:</strong> +91 7757072145</p>
+
+        <br />
+
+        <h2>Education</h2>
+
+        <h3>Integrated Master of Science in Physics</h3>
+        <p><strong>University:</strong> University of Hyderabad, India</p>
+        <p><strong>Joined:</strong> August 2019</p>
+        <p><strong>Duration of course:</strong> 5 years (2019-2024)</p>
+        <p><strong>Cumulative GPA:</strong> 8.62</p>
+
+        <h3>Intermediate</h3>
+        <p>
+            <strong>School:</strong> Mount Carmel Senior Secondary School,
+            Cement Nagar, India
+        </p>
+        <p>
+            <strong>Subjects:</strong> Physics, Maths, Chemistry, Biology,
+            English
+        </p>
+        <p>
+            <strong>Board of Examination:</strong> Central Board of Secondary
+            Education (CBSE)
+        </p>
+        <p><strong>Duration:</strong> 2 years (July 2017 to July 2019)</p>
+        <p><strong>Percentage of marks obtained:</strong> 92.8%</p>
+
+        <h3>Matriculation</h3>
+        <p><strong>School:</strong> Vianney Vidya Mandir, Ghugus, India</p>
+        <p>
+            <strong>Subjects:</strong> Physics, Chemistry, Maths, Biology,
+            English literature and grammar, Home Science
+        </p>
+        <p>
+            <strong>Board of Examination:</strong> Indian Certificate of
+            Secondary Education (ICSE)
+        </p>
+        <p><strong>Year of Completion:</strong> 2017</p>
+        <p><strong>Percentage of marks obtained:</strong> 89%</p>
+
+        <br />
+
+        <h2>Master's Thesis</h2>
+        <p>
+            <strong>Project Title:</strong> “Background Estimation of Mono-Higgs
+            in 𝑏𝑏̅ final state using 2018 data of the CMS detector at the LHC,
+            CERN”
+        </p>
+        <p>
+            <strong>Supervisor:</strong> Dr Bhawna Gomber, University of
+            Hyderabad
+        </p>
+        <p><strong>Description:</strong></p>
+
+        <ul>
+            <li>
+                Among the many open questions in physics, the question of what
+                Dark Matter is, is a mysterious one.
+            </li>
+            <li>
+                In this thesis, I studied a specific 'simplified model' of dark
+                matter. The simplified model is a supersymmetric model called
+                the two-Higgs doublet model - a (2HDMa). The 2HDMa model
+                introduces a new pseudoscalar 'a', which mediates the
+                interaction between the Dark sector (denoted by $\chi$ and
+                $\bar{\chi}$) and the usual standard model particles.
+            </li>
+            <li>
+                The signal signature is a high missing transverse momentum and a
+                standard model Higgs which decays to two bottom quarks. These
+                bottom quarks produce particle jets which are identified as
+                'b-jets' using a b-tagging algorithm.
+            </li>
+            <li>
+                The analysis involves the identification of the signal (large
+                $p_T^{miss} + H\rightarrow b\bar{b} $) from various backgrounds
+                which are estimated by defining control regions and by
+                Monte-Carlo simulation.
+            </li>
+            <li>
+                I use the <strong>COFFEA framework</strong> (Columnar Object
+                Framework for Effective Analysis) as my analysis tool.
+            </li>
+            <li>
+                The analysis is originally going on at the University of
+                Wisconsin, Madison. I collaborate with the Wisconsin group to
+                perform control region studies.
+            </li>
+            <li>
+                The two major backgrounds for this analysis are top pairs
+                ($t\bar{t}$) and $Z\rightarrow \nu\bar{\nu}$. These two
+                backgrounds are estimated by estimating four different control
+                regions: single muon, single electron, double muon, and double
+                electron. I have contributed to the estimation of Top muon and
+                Top electron control region studies.
+            </li>
+        </ul>
+
+        <br />
+
+        <h2>Internships and other projects</h2>
+
+        <h3>HSF-India Trainee Project</h3>
+        <p>
+            <strong>Project:</strong> Building examples for Future Circular
+            Collider (FCC) analyses using the Columnar Framework For Effective
+            Analysis (COFFEA) framework and developing the schema class
+            implementation of FCC simulation samples in COFFEA
+        </p>
+        <p>
+            <strong>Mentors:</strong> David Lange (Princeton University), Bhawna
+            Gomber (University of Hyderabad)
+        </p>
+        <p><strong>Duration:</strong> June 2023 - Ongoing</p>
+        <p><strong>Description:</strong></p>
+        <p>
+            The purpose of this project is to build the necessary schema class
+            for FCC simulation samples in COFFEA and create examples of simple
+            analyses done in COFFEA utilizing FCC simulation samples. The schema
+            classes for the NanoAOD data structure are already present in
+            COFFEA. Developing a schema class for FCC samples would enable
+            analyses to be performed in Python and take advantage of parallel
+            processing with less time-to-insight. Based on the existing examples
+            of FCC analyses, COFFEA examples of the same are to be built and
+            documented, which will streamline the reproducibility of the
+            results.
+        </p>
+
+        <h3>Internship with CMS group at the University of Hyderabad</h3>
+        <p><strong>Supervisor:</strong> Dr Bhawna Gomber</p>
+        <p><strong>Duration:</strong> 20 th July 2022 to 4 th July 2023</p>
+
+        <ul>
+            <li>
+                Before starting my master's project, I did an internship with
+                the CMS (Compact Muon Solenoid) Group at the University of
+                Hyderabad. I did this in parallel to my coursework classes.
+            </li>
+            <li>
+                During this time, I learnt the basics of analysis in
+                experimental HEP.
+            </li>
+            <li>
+                I learnt a lot of tools: C++, ROOT, CMSSW, Python, COFFEA, bash
+                scripting and submitting jobs to Dask and HTCondor schedulers.
+            </li>
+            <li>
+                I took up the job of setting up and maintaining the newly bought
+                server for my lab. I learnt how to install RHEL-based enterprise
+                Linux on the server, installed ROOT and other HEP-relevant
+                software, deployed containerized solutions to HEP analysis like
+                singularity and docker containers, and hosted an internal
+                Jupyterhub server with containerized backends.
+            </li>
+            <li>
+                At the physics analysis part of things, I helped the PhD
+                students with an estimation of Dielectron backgrounds in their
+                analyses using ROOT and C++.
+            </li>
+        </ul>
+
+        <h3>Project in experimental nuclear physics</h3>
+        <p>
+            <strong>Title:</strong> 'Study of entanglement of photons in
+            para-positronium decay and its implications'
+        </p>
+        <p><strong>Supervisor:</strong> Prof. Rudrajyoti Palit</p>
+        <p>
+            <strong>Duration:</strong> (May 2021 to July 2021) and (Dec 2021 to
+            Jan 2022)
+        </p>
+
+        <ul>
+            <li>
+                I did a reading project on the above-mentioned title. I learnt
+                in detail about Gamma-ray spectroscopy and double Compton
+                scattering cross sections.
+            </li>
+            <li>
+                I focused on the use of segmented HPGe detectors to detect the
+                correlation between two entangled photons produced because of a
+                positronium decay ($e^+ + e^-$)
+            </li>
+            <li>
+                I learnt about the signal processing and data acquisition
+                required for such an analysis. I also learnt about CZT detectors
+                and NaI (Tl) gamma spectroscopy
+            </li>
+            <li>
+                At the end of my project, my guide posed a problem. The problem
+                was to find the relative contributions of Compton Scattering and
+                Photoelectric absorption in a full photopeak corresponding to an
+                E=0.511MeV. I solved the problem by creating a simulation in
+                Python from scratch
+            </li>
+        </ul>
+
+        <br />
+
+        <h2>Technical Skills</h2>
+
+        <ul>
+            <li>
+                Working experience in Python programming and use of modern data
+                analysis tools relating to high energy physics: COFFEA Framework
+                (Columnar Object Framework for Effective Analysis), uproot,
+                awkward array, boost histogram's hist, NumPy, Dask, HTCondor,
+                matplotlib, pandas, SciPy, etc.
+            </li>
+            <li>Working experience in C++, ROOT Framework, pyROOT and CMSSW</li>
+            <li>
+                Very good experience with the GNU/Linux operating system.
+                Working experience with Debian-based and RHEL-based systems.
+                Worked with docker, singularity and Jupyterhub
+            </li>
+            <li>
+                Familiar with machine learning and Neural Networks. Know the
+                basics of ANN, RNN and CNN and their implementation using Keras
+                and TensorFlow. Deployed TensorFlow docker and singularity
+                containers to utilize hardware acceleration through Nvidia GPU
+                in my project lab servers
+            </li>
+            <li>
+                Familiarity with other languages: Fortran, HTML, CSS,
+                JavaScript, Typescript, Bash, and Octave
+            </li>
+            <li>
+                Experience in Web Development: Made websites using React-based
+                frameworks like NextJS. Hands-on experience with maintaining a
+                web server which hosts php-based frameworks like docuwiki
+            </li>
+        </ul>
+
+        <br />
+
+        <h2>Workshops, Conferences and Volunteering work</h2>
+
+        <h3>
+            Parallel Talk at 8th Future Circular Collider Physics Workshop |
+            CERN, Switzerland
+        </h3>
+        <p><strong>Date:</strong> 13 Jan 2025 to 16 Jan 2025</p>
+        <ul>
+            <li>
+                Presented my work on FCC and COFFEA in the software part of the
+                parallel talk at the workshop
+            </li>
+            <li>
+                <a
+                    href="https://indico.cern.ch/event/1439509/contributions/6289559/attachments/2995158/5276761/FCC_Workshop_Presentation.pdf"
+                ></a
+                >Link to the talk
+            </li>
+            <li>
+                Attended the workshop's other talks for the week, to gain
+                insight into the FCC efforts
+            </li>
+            <li>
+                Found great interest and response from the FCC-SW (KEY4HEP)
+                community
+            </li>
+        </ul>
+
+        <h3>Machine Learning Workshop | University of Hyderabad</h3>
+        <p><strong>Date:</strong> 26 Oct 2022 to 28 Oct 2022</p>
+        <ul>
+            <li>Learnt the basics of ANN, CNN and RNN</li>
+            <li>Hands-on training in Machine Learning and Neural Networks</li>
+            <li>Hands-on experience with Keras and TensorFlow</li>
+            <li>
+                Created a simple neural network to separate proton beam halo
+                data from hadron data
+            </li>
+        </ul>
+
+        <h3>ICFAST Conference | University of Hyderabad</h3>
+        <p><strong>Date:</strong> 9 Sept 2022 - 12 Sept 2022</p>
+        <ul>
+            <li>
+                Attended all the talks given by Indian and Japanese professors
+            </li>
+            <li>
+                Attended poster sessions by scholars from all over the country
+            </li>
+        </ul>
+
+        <h3>Volunteered for Vigyanotsav</h3>
+        <p><strong>Date:</strong> Jan 2020 and Aug 2023</p>
+        <ul>
+            <li>
+                A science fest hosted by the Junior Science Club, University of
+                Hyderabad
+            </li>
+            <li>
+                Demonstrated and explained superconductivity to school students
+                by levitating a High $T_C$ superconductor over a magnet
+            </li>
+        </ul>
+
+        <br />
+
+        <h2>Language Proficiency</h2>
+
+        <p>
+            <strong>English:</strong> Fluent in reading, writing, speaking, and
+            listening
+        </p>
+        <p>
+            <strong>Hindi:</strong> Native speaker. Fluent in reading, writing,
+            speaking, and listening
+        </p>
+
+        <br />
+
+        <h2>Academic achievement</h2>
+        <ul>
+            <li>
+                NIUS (National Initiative for Undergraduate Studies) Scholar,
+                HBCSE, TIFR
+            </li>
+            <li>
+                Appointed as the Student's Representative in the Grievance
+                Council, College of Integrated Studies, University of Hyderabad
+                for the year 2020
+            </li>
+            <li>First ranker in the school in the CBSE XII examination</li>
+            <li>Felicitated by district MLA for excellence in studies</li>
+            <li>Fourth-ranked in the district in the ICSE X examination</li>
+            <li>Felicitated by district MLA for excellence in studies</li>
+        </ul>
+
+        <br />
+
+        <h2>Hobbies</h2>
+        <ul>
+            <li>
+                DJing, Music production, trying out new technologies related to
+                music production
+            </li>
+            <li>
+                Playing chess, trying out new open-source ware and freeware and
+                Linux distributions, making a website, and anything tech
+                related, I enjoy
+            </li>
+        </ul>
+
+        <!--  -->
 
         <footer>
             <br />
